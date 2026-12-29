@@ -1,0 +1,13 @@
+{
+  "itemGroup.snowblock": "Example Mod Tab",
+  "block.snowblock.example_block": "Example Block",
+  "item.snowblock.example_item": "Example Item",
+
+  "snowblock.configuration.title": "SnowBlock Configs",
+  "snowblock.configuration.section.snowblock.common.toml": "SnowBlock Configs",
+  "snowblock.configuration.section.snowblock.common.toml.title": "SnowBlock Configs",
+  "snowblock.configuration.items": "Item List",
+  "snowblock.configuration.logDirtBlock": "Log Dirt Block",
+  "snowblock.configuration.magicNumberIntroduction": "Magic Number Text",
+  "snowblock.configuration.magicNumber": "Magic Number"
+}
